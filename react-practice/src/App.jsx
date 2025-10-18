@@ -1,13 +1,10 @@
 import React from 'react'
 
 const App = () => {
-  function btnClick(){
-     console.log('button is clicked')
-  }
+  const a = 20;
   return (
     <div>
-      <h1>hello world</h1>
-      <button onClick={btnClick()}>click me</button>
+      <h1>value of a is {a}</h1>
     </div>
   )
 }
